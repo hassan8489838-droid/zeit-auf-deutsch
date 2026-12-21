@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>اختبار الألمانية A1: الأيام والأشهر والفصول</title>
+<meta name="claude:search" content="اختبار تفاعلي لتعلم اللغة الألمانية للمبتدئين بمستوى A1. يتدرب المتعلم على أيام الأسبوع والأشهر والفصول وحروف الجر am و im، مع تصحيح فوري وشرح عربي قصير ونطق ألماني. يشبه بطاقات المراجعة وتطبيقات الأسئلة السريعة (Quiz) بواجهة عربية هادئة.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#EDF1F0;--surface:#fff;--ink:#1E2B33;--muted:#5B6B73;--line:#C9D4D2;--primary:#1D6A74;--pink:#fff;--ok:#1E7B4B;--okbg:#DDF1E5;--bad:#B3392F;--badbg:#F8E1DE;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141C20;--surface:#1D282D;--ink:#E6EEEE;--muted:#9DB0B3;--line:#33444A;--primary:#58B6C2;--pink:#0B1A1D;--ok:#6FD39B;--okbg:#17372A;--bad:#F0968D;--badbg:#3A1E1C;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141C20;--surface:#1D282D;--ink:#E6EEEE;--muted:#9DB0B3;--line:#33444A;--primary:#58B6C2;--pink:#0B1A1D;--ok:#6FD39B;--okbg:#17372A;--bad:#F0968D;--badbg:#3A1E1C;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,-apple-system,"Noto Sans Arabic",Tahoma,sans-serif}
+main{max-width:640px;margin:0 auto;padding:22px 16px 40px}
+.de{font-weight:700;color:var(--primary);unicode-bidi:isolate}
+h1{margin:8px 0 2px;font-size:2rem;line-height:1.2}
+h1 .de{display:block;direction:ltr;text-align:right;font-size:2.4rem}
+.sub{color:var(--muted);margin:0 0 22px}
+button{font:inherit;color:inherit}
+button:focus-visible{outline:3px solid var(--primary);outline-offset:2px}
+.mode{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:right;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 10px;cursor:pointer}
+.mode:hover{border-color:var(--primary)}
+.mode b{display:block;font-size:1.08rem}
+.mode small{display:block;color:var(--muted);direction:rtl}
+.mode .n{color:var(--muted);font-size:.9rem;white-space:nowrap}
+.mode.all{background:var(--primary);border-color:var(--primary);color:var(--pink)}
+.mode.all small,.mode.all .n{color:var(--pink);opacity:.85}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--muted);font-size:.95rem}
+.link{background:none;border:0;color:var(--primary);cursor:pointer;padding:6px 0;font-weight:600}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:6px 0 0}
+.bar i{display:block;height:100%;background:var(--primary);transition:width .3s}
+.qbox{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px 18px;margin:16px 0;font-size:1.2rem}
+.qbox .de{font-size:1.55rem}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.opt{padding:14px 12px;border-radius:10px;border:2px solid var(--line);background:var(--surface);font-size:1.12rem;cursor:pointer;min-height:54px}
+.opt.l{direction:ltr;font-weight:600}
+.opt:not(:disabled):hover{border-color:var(--primary)}
+.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.fb{margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--surface);border:1px solid var(--line);border-inline-start:6px solid var(--line)}
+.fb.ok{border-inline-start-color:var(--ok)}.fb.bad{border-inline-start-color:var(--bad)}
+.fb h3{margin:0 0 4px;font-size:1.08rem}
+.fb p{margin:0}
+.note{color:var(--muted);font-size:.9rem;margin-top:8px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;border:2px solid var(--primary);background:var(--primary);color:var(--pink);font-weight:600;cursor:pointer}
+.btn.sec{background:transparent;color:var(--primary)}
+.btn svg{width:20px;height:20px;fill:currentColor}
+.score{text-align:center;margin:10px 0 4px;font-size:3.2rem;font-weight:700;direction:ltr;color:var(--primary)}
+.msg{text-align:center;margin:0 0 20px;font-size:1.15rem}
+h2{font-size:1.1rem;margin:22px 0 10px}
+.wr{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.wr .q{margin-bottom:6px}
+.wr .a{display:flex;gap:16px;flex-wrap:wrap;font-size:.98rem}
+.wr .x{color:var(--bad)}.wr .v{color:var(--ok)}
+.wr bdi{font-weight:700}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+const C={
+ days:{name:"أيام الأسبوع",noun:"اليوم",pl:"الأيام",prep:"am",items:[["Montag","الاثنين"],["Dienstag","الثلاثاء"],["Mittwoch","الأربعاء"],["Donnerstag","الخميس"],["Freitag","الجمعة"],["Samstag","السبت"],["Sonntag","الأحد"]]},
+ months:{name:"الأشهر",noun:"الشهر",pl:"الأشهر",prep:"im",items:[["Januar","يناير"],["Februar","فبراير"],["März","مارس"],["April","أبريل"],["Mai","مايو"],["Juni","يونيو"],["Juli","يوليو"],["August","أغسطس"],["September","سبتمبر"],["Oktober","أكتوبر"],["November","نوفمبر"],["Dezember","ديسمبر"]]},
+ seasons:{name:"الفصول",noun:"الفصل",pl:"الفصول",prep:"im",items:[["Frühling","الربيع"],["Sommer","الصيف"],["Herbst","الخريف"],["Winter","الشتاء"]]}
+};
+const app=document.getElementById('app');
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+const g=w=>'<bdi class="de" dir="ltr">'+w+'</bdi>';
+const hasTTS='speechSynthesis' in window;
+let S=null,lastMode=null;
+
+function buildPool(keys){
+ const out=[];
+ keys.forEach(k=>{
+  const c=C[k],L=c.items,n=L.length;
+  const others=(i,f)=>shuffle(L.filter((_,j)=>j!==i)).slice(0,3).map(f);
+  L.forEach(([de,ar],i)=>{
+   const nx=L[(i+1)%n],pv=L[(i-1+n)%n];
+   out.push({key:k+i+'a',q:'ما معنى '+g(de)+'؟',lang:'ar',ans:ar,opts:[ar,...others(i,x=>x[1])],say:de,ex:g(de)+' تعني «'+ar+'».'});
+   out.push({key:k+i+'b',q:'كيف تقول «'+ar+'» بالألمانية؟',lang:'de',ans:de,opts:[de,...others(i,x=>x[0])],say:de,ex:'«'+ar+'» بالألمانية '+g(de)+'.'});
+   out.push({key:k+i+'c',q:'اختر الكلمة الصحيحة: '+g('___ '+de),lang:'de',ans:c.prep,opts:['am','im'],say:c.prep+' '+de,ex:'مع '+c.pl+' نستخدم '+g(c.prep)+': '+g(c.prep+' '+de)+'.'});
+   out.push({key:k+i+'d',q:'ما هو '+c.noun+' الذي يأتي بعد '+g(de)+'؟',lang:'de',ans:nx[0],opts:[nx[0],...others((i+1)%n,x=>x[0]).filter(x=>x!==de).concat(de).slice(0,3)],say:nx[0],ex:'بعد '+g(de)+' يأتي '+g(nx[0])+' ('+nx[1]+').'});
+   out.push({key:k+i+'e',q:'ما هو '+c.noun+' الذي يأتي قبل '+g(de)+'؟',lang:'de',ans:pv[0],opts:[pv[0],...others((i-1+n)%n,x=>x[0]).filter(x=>x!==de).concat(de).slice(0,3)],say:pv[0],ex:'قبل '+g(de)+' يأتي '+g(pv[0])+' ('+pv[1]+').'});
+  });
+ });
+ return out;
+}
+
+function home(){
+ S=null;
+ app.innerHTML='<h1><span class="de">Zeit auf Deutsch</span>الوقت بالألمانية</h1>'+
+ '<p class="sub">تدرّب على الأيام والأشهر والفصول وحرفَي الجر am وim. مستوى A1.</p>'+
+ [['days','Montag … Sonntag','10 أسئلة'],['months','Januar … Dezember','10 أسئلة'],['seasons','Frühling … Winter','10 أسئلة'],['all','اختبار شامل: كل المواضيع','15 سؤالًا']].map(([k,s,n])=>
+  '<button class="mode'+(k==='all'?' all':'')+'" onclick="start(\''+k+'\')"><span><b>'+(k==='all'?'اختبار شامل':C[k].name)+'</b><small>'+(k==='all'?'أسئلة عشوائية من كل المواضيع':'<bdi dir="ltr" class="de">'+s+'</bdi>')+'</small></span><span class="n">'+n+'</span></button>').join('');
+}
+
+function start(mode){
+ lastMode=mode;
+ const pool=shuffle(buildPool(mode==='all'?['days','months','seasons']:[mode]));
+ run(pool.slice(0,mode==='all'?15:10));
+}
+function run(list){
+ S={qs:list.map(q=>({...q,opts:shuffle(q.opts)})),i:0,res:[],done:false};
+ showQ();
+}
+function showQ(){
+ const q=S.qs[S.i],n=S.qs.length;
+ S.done=false;
+ app.innerHTML='<div class="top"><span>السؤال '+(S.i+1)+' من '+n+'</span><button class="link" onclick="home()">إنهاء</button></div>'+
+ '<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="'+n+'" aria-valuenow="'+S.i+'"><i style="width:'+(S.i/n*100)+'%"></i></div>'+
+ '<div class="qbox">'+q.q+'</div>'+
+ '<div class="opts">'+q.opts.map((o,j)=>'<button class="opt'+(q.lang==='de'?' l':'')+'" onclick="pick('+j+')">'+o+'</button>').join('')+'</div>'+
+ '<div id="fb" aria-live="polite"></div>';
+}
+function pick(j){
+ if(S.done)return;S.done=true;
+ const q=S.qs[S.i],chosen=q.opts[j],ok=chosen===q.ans;
+ S.res.push({q,chosen,ok});
+ document.querySelectorAll('.opt').forEach((b,k)=>{
+  b.disabled=true;
+  if(q.opts[k]===q.ans)b.classList.add('ok');
+  else if(k===j)b.classList.add('bad');
+ });
+ const last=S.i===S.qs.length-1;
+ document.getElementById('fb').innerHTML='<div class="fb '+(ok?'ok':'bad')+'"><h3>'+(ok?'صحيح!':'إجابة خاطئة')+'</h3><p>'+(ok?'':'الإجابة الصحيحة: '+(q.lang==='de'?g(q.ans):'<b>'+q.ans+'</b>')+'. ')+q.ex+'</p>'+
+ '<div class="row">'+(hasTTS?'<button class="btn sec" onclick="say()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>انطق الكلمة</button>':'')+
+ '<button class="btn" id="nx" onclick="next()">'+(last?'عرض النتيجة':'التالي')+'</button></div><p class="note" id="vn"></p></div>';
+ document.getElementById('nx').focus();
+}
+function say(){
+ if(!hasTTS)return;
+ const q=S.qs[S.i]||S.qs[S.qs.length-1];
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(q.say);
+ u.lang='de-DE';u.rate=.85;
+ const vs=speechSynthesis.getVoices(),v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith('de'));
+ if(v)u.voice=v;
+ else if(vs.length){const n=document.getElementById('vn');if(n)n.textContent='لم أجد صوتًا ألمانيًا على جهازك، فقد يختلف النطق.';}
+ speechSynthesis.speak(u);
+}
+function next(){
+ if(S.i<S.qs.length-1){S.i++;showQ();}else result();
+}
+function result(){
+ const n=S.res.length,sc=S.res.filter(r=>r.ok).length,wrong=S.res.filter(r=>!r.ok),p=sc/n;
+ const m=p>=.9?'ممتاز! أنت متمكن من هذا الدرس.':p>=.7?'جيد جدًا، قريب من الإتقان.':p>=.5?'جيد، راجع الأخطاء وحاول مرة أخرى.':'لا بأس، التكرار هو الطريق. أعد المحاولة.';
+ const fmt=(r,v)=>r.q.lang==='de'?g(v):'<bdi>'+v+'</bdi>';
+ app.innerHTML='<div class="score">'+sc+' / '+n+'</div><p class="msg">'+m+'</p>'+
+ (wrong.length?'<h2>الأسئلة التي أخطأت بها ('+wrong.length+')</h2>'+wrong.map(r=>'<div class="wr"><div class="q">'+r.q.q+'</div><div class="a"><span class="x">إجابتك: '+fmt(r,r.chosen)+'</span><span class="v">الصحيحة: '+fmt(r,r.q.ans)+'</span></div></div>').join(''):'<p class="msg">لا توجد أخطاء. عمل رائع!</p>')+
+ '<div class="row">'+(wrong.length?'<button class="btn" onclick="retry()">إعادة الأسئلة الخاطئة فقط</button>':'')+
+ '<button class="btn sec" onclick="start(lastMode)">اختبار جديد بنفس الموضوع</button><button class="btn sec" onclick="home()">القائمة الرئيسية</button></div>';
+ window.scrollTo(0,0);
+}
+function retry(){
+ run(shuffle(S.res.filter(r=>!r.ok).map(r=>r.q)));
+}
+if(hasTTS)speechSynthesis.getVoices();
+home();
+</script>
+</body>
+</html>
